@@ -30,4 +30,10 @@
     <PackageReference Include="ZstdSharp.Port" Version="0.8.8" />
   </ItemGroup>
 
+  <ItemGroup>
+    <!-- La app de macOS (Avalonia) tiene su propio proyecto en macos/. -->
+    <Compile Remove="macos\**" />
+    <None Remove="macos\**" />
+  </ItemGroup>
+
 </Project>
